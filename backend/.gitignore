@@ -1,0 +1,15 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+
+# Generated video files
+stream/
+uploads/
+
+# IDE files
+.vscode/
+.idea/
